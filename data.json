@@ -1,0 +1,26 @@
+[
+    {
+        "name": "sowmya",
+        "marks": 92,
+        "attendance": 1,
+        "result": "Pass"
+    },
+    {
+        "name": "madhav",
+        "marks": 98,
+        "attendance": 1,
+        "result": "Pass"
+    },
+    {
+        "name": "haritha",
+        "marks": 96,
+        "attendance": 1,
+        "result": "Pass"
+    },
+    {
+        "name": "prasanna",
+        "marks": 90,
+        "attendance": 1,
+        "result": "Pass"
+    }
+]
